@@ -1,53 +1,55 @@
-# 🪴 ai-projects-masaustu-bitki: Saksı
+# 🪴 ai-projects-masaustu-bitki: Saksı (Flowerpot)
 
-Masaüstünün köşesinde duran küçük bir piksel saksı. İçindeki bitki **gerçek zamanla, günler içinde** büyür: sularsan serpilir, unutursan sararıp sarkar, mola verdikçe güneşlenir.
+A small pixel flowerpot in the corner of your desktop. The plant in it grows **in real time, over days**: it does well if you water it, turns yellow and droops if you forget it, and gets some sun when you take a break.
 
-Kurulum gerektirmez: Windows'ta hazır gelen PowerShell ve .NET ile çalışır. [Simit](https://github.com/HQPE/ai-projects-masaustu-kedi)'in bahçe arkadaşı.
+No installation needed: it runs with the PowerShell and .NET that come with Windows. The garden friend of [Simit](https://github.com/HQPE/ai-projects-masaustu-kedi) (cat).
 
-![Dört tür](docs/turler.png)
+> The menus are in Turkish. This page gives the English meaning.
 
-## ⚡ Kullanım
+![Four plants](docs/turler.png)
 
-**`Saksi.vbs`** dosyasına çift tıkla. İlk açılışta bitkini seçersin; saksı ekranın sağ altında, görev çubuğunun üstünde belirir.
+## ⚡ How to use
 
-- Saksıya tıklayınca **bakım paneli** açılır: Sula, Gübre ver, Konuş, Topla.
-- Saksıyı sürükleyip istediğin yere koyabilirsin.
-- Kapatmak için sağ alttaki simgeye sağ tıklayıp **Çıkış**'ı seç.
+Double-click **`Saksi.vbs`**. The first time, you choose your plant. The pot appears at the bottom right of the screen, on top of the taskbar.
 
-> `Saksi.bat` de aynı işi yapar ama bir an konsol penceresi açar. Windows Terminal varsayılan konsolsa boş pencere kalabildiği için `Saksi.vbs` önerilir.
+- Click the pot to open the **care panel**: Sula (Water), Gübre ver (Fertilize), Konuş (Talk), Topla (Pick).
+- Drag the pot anywhere you like.
+- To close it, right-click the icon at the bottom right and choose **Çıkış** (Exit).
 
-## 🌱 Büyüme
+> `Saksi.bat` does the same thing, but opens a console window for a moment. If Windows Terminal is your default console, an empty window can stay open, so `Saksi.vbs` is better.
 
-![Büyüme aşamaları](docs/buyume.png)
+## 🌱 Growing
 
-| Tür | Özelliği |
+![Growth stages](docs/buyume.png)
+
+| Plant | What it is like |
 |---|---|
-| **Sardunya** | Anneannenin sardunyasından bir dal. Orta düzeyde su ister, kırmızı çiçek açar (yaklaşık 5 gün). |
-| **Fesleğen** | Hızlı büyür ama çabuk susar. |
-| **Kaktüs** | Yavaş büyür, çok az su ister; fazla sulanırsa küser. |
-| **Deve tabanı** | Büyük yapraklar çıkarır; olgunlaşınca yaprakları delik delik olur. |
+| **Sardunya** (geranium) | A cutting from your grandmother's geranium. Needs a medium amount of water and opens red flowers (about 5 days). |
+| **Fesleğen** (basil) | Grows fast but gets thirsty quickly. |
+| **Kaktüs** (cactus) | Grows slowly and needs very little water; too much water upsets it. |
+| **Deve tabanı** (monstera) | Grows big leaves; when it is grown up, the leaves get holes. |
 
-- **Su:** Zamanla azalır. Su bitince büyüme durur, yapraklar sararıp sarkar. Bitki ölmez; sulayınca toparlanır. Fazla su toprağı çamur yapar ve bitki birkaç saat büyümez.
-- **Bilgisayar kapalıyken** de zaman işler; açınca geçen süre hesaplanır.
-- **Gübre:** günde bir kez, büyümeyi 3 saat ileri atar.
-- **Konuş:** bitki cevap verir; saatte bir küçük büyüme bonusu.
-- **Mola güneşi:** 40 dakikadan uzun çalışıp en az 5 dakika ara verirsen bitki güneşlenip fazladan büyür.
-- **Çiçek toplama ve saksılar:** İlk çiçekte zeytinyağı tenekesi, 3 çiçek toplayınca mavi çini saksı açılır.
-- Aşama atlayınca parıltı ve tatlı bir çan sesi; susayınca küçük bir su damlası ve bildirim.
-- Tam ekran oyun veya film açılınca saksı gizlenir.
+- **Water:** It goes down over time. When it runs out, the plant stops growing and the leaves turn yellow and droop. The plant doesn't die; it gets better when you water it. Too much water turns the soil to mud and the plant doesn't grow for a few hours.
+- **Time passes while the computer is off too**; when you open it, the time in between is counted.
+- **Fertilizer:** once a day, moves growth forward by 3 hours.
+- **Talk:** the plant answers you; a small growth bonus once an hour.
+- **Break sun:** If you work for more than 40 minutes and then take a break of at least 5 minutes, the plant gets some sun and grows extra.
+- **Picking flowers and new pots:** Your first flower unlocks an olive oil tin. Picking 3 flowers unlocks a blue tile pot.
+- A sparkle and a sweet bell sound when it reaches a new stage; a small water drop and a notification when it is thirsty.
+- The pot hides when a full-screen game or movie opens.
 
-## ⚙️ Menü (sağ alttaki simge)
+## ⚙️ Menu (icon at the bottom right)
 
-Bakım paneli, sula, saksı seç, yeni bitki ek, boyut, her zaman üstte, sesler, Windows açılınca başlat, konumu sıfırla.
+Care panel, water, choose a pot, plant a new one, size, always on top, sounds, start with Windows, reset position.
 
-Durum `%APPDATA%\SaksiMasaustu\durum.txt` dosyasında saklanır. Bir sorun olursa ayrıntılar `saksi-hata.log` dosyasına yazılır.
+Its state is saved in `%APPDATA%\SaksiMasaustu\durum.txt`. If there is a problem, the details go to `saksi-hata.log`.
 
-## 🧠 Nasıl çalışır?
+## 🧠 How does it work?
 
-- `Saksi.cs`, Windows'ta hazır gelen C# derleyicisiyle `saksi.ps1` tarafından açılışta derlenir.
-- Saksı, arka planı şeffaf ve odak çalmayan küçük bir penceredir.
-- Bütün çizimler ve sesler dosya kullanmadan kodla üretilir.
+- `saksi.ps1` builds `Saksi.cs` at start with the C# compiler that comes with Windows.
+- The pot is a small window with a transparent background that doesn't take focus.
+- All drawings and sounds are made with code, without files.
 
-## Lisans
+## License
 
 MIT
